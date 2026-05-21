@@ -1,0 +1,12 @@
+first check node and npm is intall or not
+  node -v
+  npm -v
+
+now command to create project
+
+  npm create vite
+  then enter project name
+  enter package name in lowercase
+  select react
+  then select javascript  	
+  npm run dev to run project  
